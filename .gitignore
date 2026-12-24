@@ -21,5 +21,6 @@ crash.*.log
 *.swp
 *.swo
 
-# Stray lock files created by running terraform inside a module directory
-modules/*/.terraform.lock.hcl
+# Provider lock files (also stray ones from running terraform inside a module)
+.terraform.lock.hcl
+**/.terraform.lock.hcl
