@@ -1,0 +1,25 @@
+# Terraform working directories (provider binaries are hundreds of MB)
+.terraform/
+**/.terraform/
+
+# State can contain secrets and is machine-specific
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+
+# Local variable files and overrides
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Logs and editor temp files
+crash.log
+crash.*.log
+*.swp
+*.swo
+
+# Stray lock files created by running terraform inside a module directory
+modules/*/.terraform.lock.hcl
